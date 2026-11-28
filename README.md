@@ -1,5 +1,7 @@
 ﻿# horizon-mod-porter
 
+**English** · [Русский](README.ru.md)
+
 Claude Code skills for porting Minecraft Java mods (Forge, NeoForge, Fabric, Quilt, legacy Forge; 1.7 → 26.x) to **[Horizon](https://playhorizon.dev)**, the Rust reimplementation of Minecraft: Java Edition 26.3.
 
 Horizon doesn't run Java jars, so a port means **rebuilding** the mod. The skills split that work like this:
@@ -10,6 +12,26 @@ Horizon doesn't run Java jars, so a port means **rebuilding** the mod. The skill
 The skill treats the vendored SDK as the only source of API names, so it never guesses them. At the end it writes an honest report: each feature is ✅ ported, 🟡 approximated, ⚠️ deferred or ❌ not ported.
 
 > Unofficial. Not affiliated with Mojang, Microsoft or the Horizon project. Respect each mod's licence: publishing a port of an All-Rights-Reserved mod needs the author's permission.
+
+## 🤖 Paste this into Claude to install it for you
+
+Open Claude Code (terminal, desktop app or IDE extension) and paste:
+
+```text
+Install the Minecraft-to-Horizon porting skills from
+https://github.com/shadowfiendghoul/horizon-mod-porter
+
+1. Clone the repo into a temporary folder.
+2. Copy both folders from skills/ (horizon-mod-porter and horizon-port-ultra)
+   into ~/.claude/skills/ so they work in every project. If folders with those
+   names already exist, show me the differences and ask first.
+3. Run the toolchain check with auto-install:
+   python ~/.claude/skills/horizon-mod-porter/scripts/check_toolchain.py --kind wasm --install
+   If Rust itself is missing, tell me how to install it.
+4. Delete the temporary folder and tell me briefly what was installed and what, if anything, is left for me to do.
+```
+
+Start a new session afterwards and the skills are available.
 
 ## Skills
 
