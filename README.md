@@ -1,6 +1,9 @@
-﻿# horizon-mod-porter
+﻿<p align="center">
+  <a href="README.md"><img alt="English" src="https://img.shields.io/badge/lang-English-blue?style=for-the-badge"></a>
+  <a href="README.ru.md"><img alt="Русский" src="https://img.shields.io/badge/%D1%8F%D0%B7%D1%8B%D0%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-red?style=for-the-badge"></a>
+</p>
 
-**English** · [Русский](README.ru.md)
+# horizon-mod-porter
 
 Claude Code skills for porting Minecraft Java mods (Forge, NeoForge, Fabric, Quilt, legacy Forge; 1.7 → 26.x) to **[Horizon](https://playhorizon.dev)**, the Rust reimplementation of Minecraft: Java Edition 26.3.
 

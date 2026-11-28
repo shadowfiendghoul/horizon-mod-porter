@@ -1,6 +1,9 @@
-# horizon-mod-porter
+<p align="center">
+  <a href="README.md"><img alt="English" src="https://img.shields.io/badge/lang-English-blue?style=for-the-badge"></a>
+  <a href="README.ru.md"><img alt="Русский" src="https://img.shields.io/badge/%D1%8F%D0%B7%D1%8B%D0%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-red?style=for-the-badge"></a>
+</p>
 
-[English](README.md) · **Русский**
+# horizon-mod-porter
 
 Скиллы для Claude Code, которые переносят Java-моды Minecraft (Forge, NeoForge, Fabric, Quilt и старый Forge, версии от 1.7 до 26.x) на **[Horizon](https://playhorizon.dev)**: это Minecraft: Java Edition 26.3, переписанный на Rust.
 
